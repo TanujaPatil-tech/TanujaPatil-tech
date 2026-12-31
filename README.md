@@ -66,15 +66,6 @@ An AI-powered chatbot application integrating Gemini API with a React frontend a
 ## 🧠 Coding Profiles
 
 - [LeetCode](https://leetcode.com/u/tanuja2084/)
-- [GitHub](https://github.com/TanujaPatil-tech)
-
----
-
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=TanujaPatil-tech&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=TanujaPatil-tech&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
 
