@@ -24,7 +24,7 @@ C++ | JavaScript | HTML5 | CSS3
 
 **Frontend**
 
-React.js | HTML | CSS | JavaScript
+HTML5 | CSS3 | JavaScript | React.js | Tailwind CSS | Bootstrap
 
 **Backend**
 
